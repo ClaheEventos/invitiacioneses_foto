@@ -2,7 +2,7 @@
   "name": "mi-app",
   "version": "0.0.0",
   "private": true,
-  "homepage": "https://ClaheEventos.github.io/invitiacioneses_foto",
+  "homepage": "https://claheeventos.github.io/invitiacioneses_foto/",
   "type": "module",
   "scripts": {
     "dev": "vite",
